@@ -1,0 +1,5 @@
+{
+  "name": "Shiba Task Bot Simulator",
+  "description": "A web-based simulation of a Telegram bot where users can earn Shiba tokens by completing tasks and inviting friends. This application demonstrates a chat-like interface and uses AI to generate dynamic tasks.",
+  "requestFramePermissions": []
+}
